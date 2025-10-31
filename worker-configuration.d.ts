@@ -13,6 +13,16 @@ declare namespace Cloudflare {
 		S3_ENDPOINT: string;
 		USERNAME: string;
 		PASSWORD: string;
+
+		// Rate limiting
+		RATE_LIMIT?: KVNamespace;
+		RATE_LIMIT_ENABLED?: string;
+		RATE_LIMIT_REQUESTS?: string;
+		RATE_LIMIT_WINDOW?: string;
+		RATE_LIMIT_AUTH_FAILURES?: string;
+		RATE_LIMIT_AUTH_WINDOW?: string;
+		RATE_LIMIT_BLOCK_DURATION?: string;
+		RATE_LIMIT_WHITELIST_IPS?: string;
 	}
 }
 interface Env extends Cloudflare.Env {}
